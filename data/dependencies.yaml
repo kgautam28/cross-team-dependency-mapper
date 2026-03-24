@@ -1,0 +1,141 @@
+program: "Platform Modernization Initiative"
+quarter: "Q3 2024"
+
+teams:
+  - name: Platform
+    lead: Sarah Kim
+    members: 8
+  - name: Backend
+    lead: James Chen
+    members: 6
+  - name: Frontend
+    lead: Maria Lopez
+    members: 5
+  - name: Data
+    lead: Raj Patel
+    members: 4
+  - name: Mobile
+    lead: Lisa Wang
+    members: 4
+  - name: Security
+    lead: Tom Brooks
+    members: 3
+  - name: DevOps
+    lead: Anil Kumar
+    members: 3
+  - name: QA
+    lead: Nina Popov
+    members: 4
+
+dependencies:
+  - from: Backend
+    to: Platform
+    type: blocks
+    deliverable: "New API gateway endpoints"
+    status: in_progress
+    due_date: "2024-07-15"
+    risk: medium
+
+  - from: Frontend
+    to: Backend
+    type: blocks
+    deliverable: "REST API v2 contracts"
+    status: completed
+    due_date: "2024-06-30"
+    risk: low
+
+  - from: Mobile
+    to: Backend
+    type: blocks
+    deliverable: "GraphQL API for mobile clients"
+    status: in_progress
+    due_date: "2024-07-20"
+    risk: high
+
+  - from: Data
+    to: Platform
+    type: blocks
+    deliverable: "Event streaming infrastructure (Kafka)"
+    status: at_risk
+    due_date: "2024-07-01"
+    risk: critical
+
+  - from: Data
+    to: Backend
+    type: consumes
+    deliverable: "User analytics events"
+    status: in_progress
+    due_date: "2024-07-30"
+    risk: medium
+
+  - from: Security
+    to: Backend
+    type: blocks
+    deliverable: "OAuth2 token service integration"
+    status: completed
+    due_date: "2024-06-15"
+    risk: low
+
+  - from: Security
+    to: Platform
+    type: blocks
+    deliverable: "mTLS certificate management"
+    status: in_progress
+    due_date: "2024-07-10"
+    risk: medium
+
+  - from: DevOps
+    to: Platform
+    type: blocks
+    deliverable: "Kubernetes cluster migration"
+    status: in_progress
+    due_date: "2024-07-25"
+    risk: high
+
+  - from: QA
+    to: Backend
+    type: consumes
+    deliverable: "API test automation framework"
+    status: in_progress
+    due_date: "2024-07-15"
+    risk: low
+
+  - from: QA
+    to: Frontend
+    type: consumes
+    deliverable: "E2E test suite"
+    status: at_risk
+    due_date: "2024-07-10"
+    risk: medium
+
+  - from: Frontend
+    to: Platform
+    type: blocks
+    deliverable: "CDN and edge caching config"
+    status: not_started
+    due_date: "2024-08-01"
+    risk: medium
+
+  - from: Mobile
+    to: Security
+    type: blocks
+    deliverable: "Mobile app signing certificates"
+    status: completed
+    due_date: "2024-06-20"
+    risk: low
+
+  - from: DevOps
+    to: Data
+    type: blocks
+    deliverable: "Kafka cluster provisioning"
+    status: at_risk
+    due_date: "2024-06-28"
+    risk: critical
+
+  - from: Frontend
+    to: Data
+    type: consumes
+    deliverable: "Real-time analytics dashboard data"
+    status: not_started
+    due_date: "2024-08-15"
+    risk: low
